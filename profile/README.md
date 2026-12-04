@@ -6,18 +6,14 @@
   <a href="https://fenix.tecnico.ulisboa.pt/homepage/ist30274"><img alt="Scientific lead" src="https://img.shields.io/badge/Lead-Prof.%20Carlos%20B.%20da%20Silva-0b3d91?style=flat-square"></a>
   <a href="https://tecnico.ulisboa.pt"><img alt="Instituto Superior Técnico" src="https://img.shields.io/badge/Instituto%20Superior%20T%C3%A9cnico-Lisbon-009de0?style=flat-square"></a>
   <a href="https://www.idmec.tecnico.ulisboa.pt"><img alt="IDMEC" src="https://img.shields.io/badge/IDMEC-LAETA-555?style=flat-square"></a>
-  <img alt="Fortran · MPI" src="https://img.shields.io/badge/Fortran%20%C2%B7%20MPI-HPC-734f96?style=flat-square">
+  <img alt="Fortran · MPI · 2DECOMP&amp;FFT" src="https://img.shields.io/badge/Fortran%20%C2%B7%20MPI-2DECOMP%26FFT-734f96?style=flat-square">
 </p>
 
 ## 👋 About us
 
-**LASEF** is the turbulence research group led by
-[**Prof. Carlos B. da Silva**](https://fenix.tecnico.ulisboa.pt/homepage/ist30274)
-at the Department of Mechanical Engineering of **Instituto Superior Técnico (University of Lisbon)**, within **IDMEC / LAETA**.
+**LASEF** is the turbulence research group led by [**Prof. Carlos B. da Silva**](https://fenix.tecnico.ulisboa.pt/homepage/ist30274) at the Department of Mechanical Engineering of **Instituto Superior Técnico (University of Lisbon)**, within **IDMEC / LAETA**.
 
-We study the physics of turbulence with **Direct Numerical Simulations (DNS)**, resolving every scale of motion with no
-turbulence model, on European supercomputers. Our simulations use billions of grid points and produce large
-databases that we analyse with in-house post-processing tools.
+We study the physics of turbulence with **Direct Numerical Simulations (DNS)**, resolving every scale of motion with no turbulence model, on European supercomputers. Our simulations use billions of grid points and produce large databases that we analyse with in-house post-processing tools.
 
 ## 🎬 In motion
 
@@ -26,44 +22,37 @@ databases that we analyse with in-house post-processing tools.
   <sub><b>Turbulent jet</b>: passive scalar field from a direct numerical simulation</sub>
 </p>
 
-<table>
-  <tr>
-    <td width="50%"><img src="assets/tnti-story.gif" alt="From the turbulent jet to the turbulent/non-turbulent interface and entrainment"><br><sub><b>From jet to interface</b>: zooming into the turbulent/non-turbulent interface where entrainment happens</sub></td>
-    <td width="50%"><img src="assets/spatial-vs-temporal.gif" alt="Spatially and temporally developing simulations"><br><sub><b>Spatial vs temporal</b>: spatially developing and temporally evolving simulations</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="assets/tnti-story.gif" alt="From the turbulent jet to the turbulent/non-turbulent interface and entrainment" width="61%">
+  <img src="assets/spatial-vs-temporal.gif" alt="Spatially developing and temporally evolving simulations" width="37%">
+</p>
+<p align="center"><sub><b>Left:</b> zooming into the turbulent/non-turbulent interface · <b>Right:</b> spatial vs temporal simulations</sub></p>
 
 ## 🔬 Research topics
 
-- **Turbulent/non-turbulent interfaces and entrainment**: the thin layer at the edge of turbulent flows, its viscous
-  super-layer and turbulent sub-layer, how its thickness scales with Reynolds number, and how surrounding fluid is
-  drawn into the turbulence. This also covers turbulent/turbulent interfaces and shearless turbulent merging.
-- **Free shear flows**: planar and round jets, coaxial jets, wakes and mixing layers, including transition and
-  vortex control of jets
-- **Small-scale turbulence**: velocity-gradient invariants, intense vorticity structures, enstrophy and
-  energy-dissipation dynamics in isotropic turbulence, and how universal they are
-- **Viscoelastic (polymer) turbulence**: DNS of FENE-P fluids, the polymer-modified energy cascade,
-  elasto-inertial turbulence, and viscoelastic jets and wakes
+- **Turbulent/non-turbulent interfaces and entrainment**: the thin layer at the edge of turbulent flows, its viscous super-layer and turbulent sub-layer, how its thickness scales with Reynolds number, and how surrounding fluid is drawn into the turbulence. This also covers turbulent/turbulent interfaces and shearless turbulent merging.
+- **Free shear flows**: planar and round jets, coaxial jets, wakes and mixing layers, including transition and vortex control of jets
+- **Small-scale turbulence**: velocity-gradient invariants, intense vorticity structures, enstrophy and energy-dissipation dynamics in isotropic turbulence, and how universal they are
+- **Viscoelastic (polymer) turbulence**: DNS of FENE-P fluids, the polymer-modified energy cascade, elasto-inertial turbulence, and viscoelastic jets and wakes
 - **Large-eddy simulation**: subgrid-scale models, tested against DNS
-- **Scalar mixing and turbulence–radiation interaction**: transport of passive scalars and the coupling between turbulent
-  fluctuations and radiative heat transfer
+- **Scalar mixing and turbulence–radiation interaction**: transport of passive scalars and the coupling between turbulent fluctuations and radiative heat transfer
 - **Numerical methods**: pseudo-spectral solvers, including their combination with immersed-boundary methods
 
-<table>
-  <tr>
-    <td width="50%"><img src="assets/wake-irrotational-boundary.jpg" alt="Irrotational boundary of a planar wake"><br><sub><b>Planar wake</b>: iso-surface of vorticity magnitude marking the irrotational boundary</sub></td>
-    <td width="50%"><img src="assets/interface-envelope.jpg" alt="Irrotational boundary and interface envelope"><br><sub><b>Irrotational boundary</b> and its envelope at the edge of a turbulent region</sub></td>
-  </tr>
-  <tr>
-    <td><img src="assets/vortex-structures.jpg" alt="Intense vorticity structures in a DNS"><br><sub><b>Intense vorticity structures</b> and low-pressure regions in a large DNS</sub></td>
-    <td><img src="assets/planar-jet-vorticity.jpg" alt="Vorticity magnitude in a planar jet DNS"><br><sub><b>Planar jet</b>: vorticity magnitude, the field used to locate the interface</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="assets/wake-irrotational-boundary.jpg" alt="Irrotational boundary of a planar wake" width="100%"><br>
+  <sub><b>Planar wake</b>: iso-surface of vorticity magnitude marking the irrotational boundary</sub>
+</p>
+
+<p align="center">
+  <img src="assets/interface-envelope.jpg" alt="Irrotational boundary and interface envelope" width="32%">
+  <img src="assets/vortex-structures.jpg" alt="Intense vorticity structures in a DNS" width="32%">
+  <img src="assets/planar-jet-vorticity.jpg" alt="Vorticity magnitude in a planar jet DNS" width="32%">
+</p>
+<p align="center"><sub><b>Left:</b> interface envelope · <b>Middle:</b> intense vortices · <b>Right:</b> planar jet vorticity</sub></p>
 
 ## 🖥️ Computational tools
 
-Our simulations run on an in-house **pseudo-spectral DNS code in Fortran with MPI parallelisation**, built on the
-[2DECOMP&FFT](https://github.com/2decomp-fft/2decomp-fft) library.
+Our simulations run on an in-house **pseudo-spectral DNS code in Fortran with MPI parallelisation**, built on the [2DECOMP&FFT](https://github.com/2decomp-fft/2decomp-fft) library.
 
 ## 📚 Publications
 
@@ -91,7 +80,7 @@ Our simulations run on an in-house **pseudo-spectral DNS code in Fortran with MP
 
 ## 🤝 Join us
 
-We welcome MSc and PhD students and postdocs interested in turbulence, numerical methods and high-performance computing.
+We welcome MSc and PhD students and postdocs interested in turbulence, numerical methods and high-performance computing.<br>
 Contact **Prof. Carlos B. da Silva**: [carlos.silva@tecnico.ulisboa.pt](mailto:carlos.silva@tecnico.ulisboa.pt)
 
 ---
